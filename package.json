@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -H 127.0.0.1",
+    "prebuild": "node scripts/check-customer-bundle.mjs",
     "build": "next build --webpack",
     "start": "next start -H 127.0.0.1",
     "test": "node --test tests/*.test.mjs"

@@ -4,4 +4,5 @@ data/
 .env*
 *.tsbuildinfo
 public/partner/
-public/customer/
+# Vercel deploys this Flutter bundle directly from GitHub.
+public/customer/.last_build_id
