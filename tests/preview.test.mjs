@@ -28,4 +28,23 @@ test("Hosted demo requires an allowed preview origin and signed, unexpired sessi
   req.headers.set("origin", "https://" + host);
   process.env.VERCEL_ENV = "production";
   assert.equal(local(req), false);
+
+  const customHost = "fullmartdashboard.agnixstudio.com";
+  process.env.VERCEL_PROJECT_PRODUCTION_URL = customHost;
+  req.headers.set("host", customHost);
+  req.headers.set("origin", "https://" + customHost);
+  assert.equal(local(req), true);
+  req.cookies.set("fm_admin", { value: issue(req) });
+  assert.equal(authenticated(req), true);
+  req.headers.set("sec-fetch-site", "cross-site");
+  assert.equal(local(req), false);
+  req.headers.delete("sec-fetch-site");
+
+  // Explicitly support a secondary domain when Vercel reports another alias.
+  process.env.VERCEL_PROJECT_PRODUCTION_URL = "other-fullmart.example.test";
+  assert.equal(local(req), false);
+  process.env.FULLMART_DEMO_HOST = customHost;
+  assert.equal(local(req), true);
+  delete process.env.FULLMART_PREVIEW_SECRET;
+  assert.equal(local(req), false);
 });
