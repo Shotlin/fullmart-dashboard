@@ -1,0 +1,9 @@
+data
+.env*
+.next
+node_modules
+*.sqlite*
+*.pem
+*.jks
+*.keystore
+key.properties

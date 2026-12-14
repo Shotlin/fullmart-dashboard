@@ -1,0 +1,2453 @@
+{
+  "grocery": [
+    {
+      "name": "Amul Taaza Toned Milk · 500 ml",
+      "price": 28,
+      "category": "dairy",
+      "image": "/catalog/grocery-p_amulmilk.webp"
+    },
+    {
+      "name": "Amul Gold Full Cream Milk · 1 L",
+      "price": 72,
+      "category": "dairy",
+      "image": "/catalog/grocery-p_amulgold.webp"
+    },
+    {
+      "name": "Amul Cheese Slices · 200 g",
+      "price": 139,
+      "category": "dairy",
+      "image": "/catalog/grocery-p_amulcheese.webp"
+    },
+    {
+      "name": "Amul Kool Rose Milk · 180 ml",
+      "price": 25,
+      "category": "dairy",
+      "image": "/catalog/grocery-p_amulkool.webp"
+    },
+    {
+      "name": "Amul Pure Ghee · 500 ml",
+      "price": 299,
+      "category": "oil",
+      "image": "/catalog/grocery-p_amulghee.webp"
+    },
+    {
+      "name": "Amul Cheese Cubes · 200 g",
+      "price": 129,
+      "category": "dairy",
+      "image": "/catalog/grocery-p_amulcubes.webp"
+    },
+    {
+      "name": "Britannia Good Day Cashew · 216 g",
+      "price": 40,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_goodday.webp"
+    },
+    {
+      "name": "Parle-G Glucose Biscuits · 800 g",
+      "price": 72,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_parleg.webp"
+    },
+    {
+      "name": "Britannia Tiger Krunch · 150 g",
+      "price": 28,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_tiger.webp"
+    },
+    {
+      "name": "Parle Hide & Seek · 200 g",
+      "price": 45,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_hideseek.webp"
+    },
+    {
+      "name": "Sunfeast Dark Fantasy Choco Fills · 300 g",
+      "price": 135,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_darkfantasy.webp"
+    },
+    {
+      "name": "Parle Monaco Salted · 200 g",
+      "price": 36,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_monaco.webp"
+    },
+    {
+      "name": "Tata Sampann Toor Dal · 1 kg",
+      "price": 189,
+      "category": "dal",
+      "image": "/catalog/grocery-p_tatatoor.webp"
+    },
+    {
+      "name": "Madhur Pure Sugar · 1 kg",
+      "price": 52,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_madhur.webp"
+    },
+    {
+      "name": "Saffola Gold Edible Oil · 1 L",
+      "price": 189,
+      "category": "oil",
+      "image": "/catalog/grocery-p_saffola.webp"
+    },
+    {
+      "name": "Everest Chaat Masala · 100 g",
+      "price": 64,
+      "category": "masala",
+      "image": "/catalog/grocery-p_everestchaat.webp"
+    },
+    {
+      "name": "MDH Kitchen King · 100 g",
+      "price": 78,
+      "category": "masala",
+      "image": "/catalog/grocery-p_mdhkitchen.webp"
+    },
+    {
+      "name": "Kellogg’s Corn Flakes · 475 g",
+      "price": 179,
+      "category": "atta",
+      "image": "/catalog/grocery-p_kellogg.webp"
+    },
+    {
+      "name": "Dabur Honey · 250 g",
+      "price": 159,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_chyawan.webp"
+    },
+    {
+      "name": "Kissan Mixed Fruit Jam · 500 g",
+      "price": 149,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_kissan.webp"
+    },
+    {
+      "name": "Nutella Hazelnut Spread · 350 g",
+      "price": 399,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_nutella.webp"
+    },
+    {
+      "name": "Sundrop Peanut Butter Crunchy · 462 g",
+      "price": 199,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_peanut.webp"
+    },
+    {
+      "name": "Kissan Fresh Tomato Ketchup · 850 g",
+      "price": 135,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_ketchup.webp"
+    },
+    {
+      "name": "Veeba Eggless Mayonnaise · 250 g",
+      "price": 95,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_mayo.webp"
+    },
+    {
+      "name": "Lay’s American Style Cream & Onion · 52 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_laysblue.webp"
+    },
+    {
+      "name": "Bingo Mad Angles Achaari Masti · 72 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_bingo.webp"
+    },
+    {
+      "name": "Doritos Nacho Cheese · 55 g",
+      "price": 26,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_doritos.webp"
+    },
+    {
+      "name": "Uncle Chipps Spicy Treat · 50 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_unclechipps.webp"
+    },
+    {
+      "name": "Act II Instant Popcorn Butter · 70 g",
+      "price": 28,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_actii.webp"
+    },
+    {
+      "name": "Too Yumm Multigrain Chips · 54 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_tooyumm.webp"
+    },
+    {
+      "name": "Cadbury Dairy Milk · 52 g",
+      "price": 48,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_dairymilk.webp"
+    },
+    {
+      "name": "Cadbury Dairy Milk Silk · 60 g",
+      "price": 85,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_silk.webp"
+    },
+    {
+      "name": "Cadbury 5 Star · 40 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_fivestar.webp"
+    },
+    {
+      "name": "Nestlé Munch · 45 g",
+      "price": 10,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_munch.webp"
+    },
+    {
+      "name": "Snickers Peanut Chocolate · 45 g",
+      "price": 45,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_snickers.webp"
+    },
+    {
+      "name": "Maggi Masala Noodles Pack of 4 · 280 g",
+      "price": 56,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_maggi4.webp"
+    },
+    {
+      "name": "Knorr Hot & Sour Soup · 43 g",
+      "price": 45,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_knorr.webp"
+    },
+    {
+      "name": "Thums Up · 750 ml",
+      "price": 38,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_thumsup.webp"
+    },
+    {
+      "name": "Sprite · 750 ml",
+      "price": 38,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_sprite.webp"
+    },
+    {
+      "name": "Pepsi · 750 ml",
+      "price": 38,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_pepsi.webp"
+    },
+    {
+      "name": "Maaza Mango Drink · 600 ml",
+      "price": 38,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_maaza.webp"
+    },
+    {
+      "name": "Red Bull Energy Drink · 250 ml",
+      "price": 115,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_redbull.webp"
+    },
+    {
+      "name": "Cadbury Bournvita · 500 g",
+      "price": 245,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_bournvita.webp"
+    },
+    {
+      "name": "Horlicks Classic Malt · 500 g",
+      "price": 249,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_horlicks.webp"
+    },
+    {
+      "name": "Bru Instant Coffee · 100 g",
+      "price": 255,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_bru.webp"
+    },
+    {
+      "name": "Tata Tea Gold · 500 g",
+      "price": 245,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_tatagold.webp"
+    },
+    {
+      "name": "Taj Mahal Tea · 250 g",
+      "price": 182,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_tajmahal.webp"
+    },
+    {
+      "name": "Bisleri Mineral Water · 1 L",
+      "price": 20,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_bisleri.webp"
+    },
+    {
+      "name": "Tropicana Orange Juice · 1 L",
+      "price": 119,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_tropicana.webp"
+    },
+    {
+      "name": "Clinic Plus Strong & Long Shampoo · 175 ml",
+      "price": 115,
+      "category": "personal",
+      "image": "/catalog/grocery-p_clinicplus.webp"
+    },
+    {
+      "name": "Nivea Soft Light Moisturiser · 100 ml",
+      "price": 169,
+      "category": "personal",
+      "image": "/catalog/grocery-p_nivea.webp"
+    },
+    {
+      "name": "Harpic Power Plus · 500 ml",
+      "price": 92,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_harpic.webp"
+    },
+    {
+      "name": "Comfort Fabric Conditioner · 860 ml",
+      "price": 225,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_comfort.webp"
+    },
+    {
+      "name": "Colin Glass Cleaner · 500 ml",
+      "price": 92,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_colin.webp"
+    },
+    {
+      "name": "Dettol Handwash Refill · 750 ml",
+      "price": 142,
+      "category": "personal",
+      "image": "/catalog/grocery-p_dettolhw.webp"
+    },
+    {
+      "name": "Cucumber · 500 g",
+      "price": 24,
+      "category": "veg",
+      "image": "/catalog/grocery-p_cucumber.webp"
+    },
+    {
+      "name": "Carrot (gajar) · 500 g",
+      "price": 32,
+      "category": "veg",
+      "image": "/catalog/grocery-p_carrot.webp"
+    },
+    {
+      "name": "Green Capsicum · 250 g",
+      "price": 28,
+      "category": "veg",
+      "image": "/catalog/grocery-p_capsicum.webp"
+    },
+    {
+      "name": "Brinjal (begun) · 500 g",
+      "price": 36,
+      "category": "veg",
+      "image": "/catalog/grocery-p_brinjal.webp"
+    },
+    {
+      "name": "Lemon · 4 pcs",
+      "price": 16,
+      "category": "veg",
+      "image": "/catalog/grocery-p_lemon.webp"
+    },
+    {
+      "name": "Garlic · 100 g",
+      "price": 24,
+      "category": "veg",
+      "image": "/catalog/grocery-p_garlic.webp"
+    },
+    {
+      "name": "French Beans · 250 g",
+      "price": 32,
+      "category": "veg",
+      "image": "/catalog/grocery-p_beans.webp"
+    },
+    {
+      "name": "Pumpkin · 500 g",
+      "price": 22,
+      "category": "veg",
+      "image": "/catalog/grocery-p_pumpkin.webp"
+    },
+    {
+      "name": "Ladyfinger (bhindi) · 250 g",
+      "price": 28,
+      "category": "veg",
+      "image": "/catalog/grocery-p_bhindi.webp"
+    },
+    {
+      "name": "Button Mushroom · 200 g",
+      "price": 52,
+      "category": "veg",
+      "image": "/catalog/grocery-p_mushroom.webp"
+    },
+    {
+      "name": "Green Grapes · 500 g",
+      "price": 96,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_grapes.webp"
+    },
+    {
+      "name": "Mango (langra) · 1 kg",
+      "price": 112,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_mango.webp"
+    },
+    {
+      "name": "Watermelon · 1 pc",
+      "price": 72,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_watermelon.webp"
+    },
+    {
+      "name": "Pineapple · 1 pc",
+      "price": 64,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_pineapple.webp"
+    },
+    {
+      "name": "Kiwi · 3 pcs",
+      "price": 99,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_kiwi.webp"
+    },
+    {
+      "name": "Strawberry · 200 g",
+      "price": 89,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_strawberry.webp"
+    },
+    {
+      "name": "Pear · 500 g",
+      "price": 96,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_pear.webp"
+    },
+    {
+      "name": "Tender Coconut · 1 pc",
+      "price": 42,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_coconut.webp"
+    },
+    {
+      "name": "Dragon Fruit · 1 pc",
+      "price": 72,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_dragon.webp"
+    },
+    {
+      "name": "Avocado · 1 pc",
+      "price": 99,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_avocado.webp"
+    },
+    {
+      "name": "Blueberries · 125 g",
+      "price": 189,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_blueberry.webp"
+    },
+    {
+      "name": "Litchi · 500 g",
+      "price": 129,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_litchi.webp"
+    },
+    {
+      "name": "Guava (peyara) · 500 g",
+      "price": 48,
+      "category": "fruits",
+      "image": "/catalog/grocery-p_guava.webp"
+    },
+    {
+      "name": "Parle-G Glucose Biscuits · 56 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_parleg.webp"
+    },
+    {
+      "name": "Lay’s Magic Masala · 26 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_lays.webp"
+    },
+    {
+      "name": "Bingo Mad Angles · 28 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_bingo.webp"
+    },
+    {
+      "name": "Uncle Chipps Spicy Treat · 25 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_unclechipps.webp"
+    },
+    {
+      "name": "Too Yumm Multigrain Chips · 18 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_tooyumm.webp"
+    },
+    {
+      "name": "Clinic Plus Shampoo · 6 ml",
+      "price": 9,
+      "category": "personal",
+      "image": "/catalog/grocery-p_clinicplus.webp"
+    },
+    {
+      "name": "Dettol Handwash · 10 ml",
+      "price": 9,
+      "category": "personal",
+      "image": "/catalog/grocery-p_dettolhw.webp"
+    },
+    {
+      "name": "Surf Excel Easy Wash · 45 g",
+      "price": 9,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_surf.webp"
+    },
+    {
+      "name": "Nestlé Munch · 20 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_munch.webp"
+    },
+    {
+      "name": "Britannia Tiger Glucose · 38 g",
+      "price": 9,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_tiger.webp"
+    },
+    {
+      "name": "Maaza Mango Drink · 160 ml",
+      "price": 19,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_maaza.webp"
+    },
+    {
+      "name": "Thums Up · 250 ml",
+      "price": 19,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_thumsup.webp"
+    },
+    {
+      "name": "Sprite · 250 ml",
+      "price": 19,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_sprite.webp"
+    },
+    {
+      "name": "Pepsi · 250 ml",
+      "price": 19,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_pepsi.webp"
+    },
+    {
+      "name": "Britannia Good Day Cashew · 75 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_goodday.webp"
+    },
+    {
+      "name": "Haldiram’s Aloo Bhujia · 60 g",
+      "price": 19,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_hbhujia.webp"
+    },
+    {
+      "name": "Clinic Plus Strong & Long Shampoo · 30 ml",
+      "price": 19,
+      "category": "personal",
+      "image": "/catalog/grocery-p_clinicplus.webp"
+    },
+    {
+      "name": "Colin Glass Cleaner · 100 ml",
+      "price": 19,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_colin.webp"
+    },
+    {
+      "name": "Act II Instant Popcorn · 70 g",
+      "price": 29,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_actii.webp"
+    },
+    {
+      "name": "Oreo Vanilla Creme · 100 g",
+      "price": 29,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_oreo.webp"
+    },
+    {
+      "name": "Parle Hide & Seek · 100 g",
+      "price": 29,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_hideseek.webp"
+    },
+    {
+      "name": "Cadbury Dairy Milk · 40 g",
+      "price": 29,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_dairymilk.webp"
+    },
+    {
+      "name": "Nivea Soft Moisturiser · 25 ml",
+      "price": 29,
+      "category": "personal",
+      "image": "/catalog/grocery-p_nivea.webp"
+    },
+    {
+      "name": "Comfort Fabric Conditioner · 100 ml",
+      "price": 29,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_comfort.webp"
+    },
+    {
+      "name": "Real Fruit Power Mixed Fruit · 200 ml",
+      "price": 29,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_realjuice.webp"
+    },
+    {
+      "name": "Britannia Marie-style Biscuit Family Pack · 300 g",
+      "price": 49,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_monaco.webp"
+    },
+    {
+      "name": "Parle-G Glucose Biscuits · 300 g",
+      "price": 49,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_parleg.webp"
+    },
+    {
+      "name": "Kissan Mixed Fruit Jam · 200 g",
+      "price": 49,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_kissan.webp"
+    },
+    {
+      "name": "Veeba Eggless Mayonnaise · 100 g",
+      "price": 49,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_mayo.webp"
+    },
+    {
+      "name": "Kissan Fresh Tomato Ketchup · 200 g",
+      "price": 49,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_ketchup.webp"
+    },
+    {
+      "name": "Harpic Power Plus · 200 ml",
+      "price": 49,
+      "category": "cleaning",
+      "image": "/catalog/grocery-p_harpic.webp"
+    },
+    {
+      "name": "Bru Instant Coffee Sachets · 10 pcs",
+      "price": 49,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_bru.webp"
+    },
+    {
+      "name": "Dabur Honey · 100 g",
+      "price": 49,
+      "category": "sugar",
+      "image": "/catalog/grocery-p_chyawan.webp"
+    },
+    {
+      "name": "Amul Cheese Slices · 5 slices",
+      "price": 49,
+      "category": "dairy",
+      "image": "/catalog/grocery-p_amulcheese.webp"
+    },
+    {
+      "name": "Premium Pine Christmas Tree · 6 ft",
+      "price": 1280,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xtree.webp"
+    },
+    {
+      "name": "Tabletop Christmas Tree with Baubles · 2 ft",
+      "price": 227,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xtree2.webp"
+    },
+    {
+      "name": "Warm White Fairy String Lights · 10 m",
+      "price": 199,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xlights.webp"
+    },
+    {
+      "name": "Santa Cap · 1 pc",
+      "price": 79,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xsanta.webp"
+    },
+    {
+      "name": "Holly Door Wreath with Bow · 1 pc",
+      "price": 349,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xwreath.webp"
+    },
+    {
+      "name": "Red & Gold Glass Baubles · 12 pcs",
+      "price": 179,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xbauble.webp"
+    },
+    {
+      "name": "Christmas Stocking · 1 pc",
+      "price": 99,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xstock.webp"
+    },
+    {
+      "name": "Glitter Star Tree Topper · 1 pc",
+      "price": 129,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xstar.webp"
+    },
+    {
+      "name": "Pine & Red Candle Set · 3 pcs",
+      "price": 159,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xcandle.webp"
+    },
+    {
+      "name": "Rich Plum Cake · 400 g",
+      "price": 349,
+      "category": "bakery",
+      "image": "/catalog/grocery-p_xplum.webp"
+    },
+    {
+      "name": "Butter Cookies Tin · 454 g",
+      "price": 399,
+      "category": "bakery",
+      "image": "/catalog/grocery-p_xcookie.webp"
+    },
+    {
+      "name": "Gingerbread Man Cookies · 120 g",
+      "price": 149,
+      "category": "bakery",
+      "image": "/catalog/grocery-p_xginger.webp"
+    },
+    {
+      "name": "Festive Gift Hamper · 1 basket",
+      "price": 1199,
+      "category": "decor",
+      "image": "/catalog/grocery-p_xhamper.webp"
+    },
+    {
+      "name": "Candy Canes · 12 pcs",
+      "price": 149,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_xcane.webp"
+    },
+    {
+      "name": "Hot Cocoa Mix with Marshmallows · 250 g",
+      "price": 299,
+      "category": "drinks",
+      "image": "/catalog/grocery-p_xcocoa.webp"
+    },
+    {
+      "name": "Assorted Chocolate Gift Box · 16 pcs",
+      "price": 549,
+      "category": "snacks",
+      "image": "/catalog/grocery-p_xchoc.webp"
+    },
+    {
+      "name": "Fruit Cake Slice · 2 slices",
+      "price": 99,
+      "category": "bakery",
+      "image": "/catalog/grocery-p_xfruitcake.webp"
+    },
+    {
+      "name": "Festive Red Icing Cupcakes · 4 pcs",
+      "price": 179,
+      "category": "bakery",
+      "image": "/catalog/grocery-p_xcup.webp"
+    },
+    {
+      "name": "Alphonso mango 1 kg",
+      "price": 370,
+      "category": "Produce"
+    },
+    {
+      "name": "Kashmir apple 4 pcs",
+      "price": 169,
+      "category": "Produce"
+    },
+    {
+      "name": "Robusta banana 6 pcs",
+      "price": 55,
+      "category": "Produce"
+    },
+    {
+      "name": "Green coconut",
+      "price": 60,
+      "category": "Produce"
+    },
+    {
+      "name": "Nagpur orange 1 kg",
+      "price": 120,
+      "category": "Produce"
+    },
+    {
+      "name": "Guava 500 g",
+      "price": 49,
+      "category": "Produce"
+    },
+    {
+      "name": "Papaya 1 kg",
+      "price": 69,
+      "category": "Produce"
+    },
+    {
+      "name": "Pineapple",
+      "price": 80,
+      "category": "Produce"
+    },
+    {
+      "name": "Watermelon 2 kg",
+      "price": 99,
+      "category": "Produce"
+    },
+    {
+      "name": "Pomegranate 2 pcs",
+      "price": 135,
+      "category": "Produce"
+    },
+    {
+      "name": "Local tomato 500 g",
+      "price": 28,
+      "category": "Produce"
+    },
+    {
+      "name": "Red onion 1 kg",
+      "price": 48,
+      "category": "Produce"
+    },
+    {
+      "name": "Potato 1 kg",
+      "price": 35,
+      "category": "Produce"
+    },
+    {
+      "name": "Cucumber 500 g",
+      "price": 29,
+      "category": "Produce"
+    },
+    {
+      "name": "Green chilli 100 g",
+      "price": 15,
+      "category": "Produce"
+    },
+    {
+      "name": "Coriander bunch",
+      "price": 18,
+      "category": "Produce"
+    },
+    {
+      "name": "Fresh spinach 250 g",
+      "price": 29,
+      "category": "Produce"
+    },
+    {
+      "name": "Ginger 100 g",
+      "price": 20,
+      "category": "Produce"
+    },
+    {
+      "name": "Garlic 100 g",
+      "price": 34,
+      "category": "Produce"
+    },
+    {
+      "name": "Button mushroom 200 g",
+      "price": 55,
+      "category": "Produce"
+    },
+    {
+      "name": "Cauliflower",
+      "price": 40,
+      "category": "Produce"
+    },
+    {
+      "name": "Carrot 500 g",
+      "price": 30,
+      "category": "Produce"
+    },
+    {
+      "name": "Beetroot 500 g",
+      "price": 37,
+      "category": "Produce"
+    },
+    {
+      "name": "Okra 250 g",
+      "price": 23,
+      "category": "Produce"
+    },
+    {
+      "name": "Green peas 500 g",
+      "price": 60,
+      "category": "Produce"
+    },
+    {
+      "name": "Capsicum 250 g",
+      "price": 41,
+      "category": "Produce"
+    },
+    {
+      "name": "Lime pack of 4",
+      "price": 20,
+      "category": "Produce"
+    },
+    {
+      "name": "Sweet corn twin pack",
+      "price": 52,
+      "category": "Produce"
+    },
+    {
+      "name": "Broccoli 250 g",
+      "price": 69,
+      "category": "Produce"
+    },
+    {
+      "name": "Mint bunch",
+      "price": 15,
+      "category": "Produce"
+    },
+    {
+      "name": "Tata Salt 1 kg",
+      "price": 28,
+      "category": "Pantry"
+    },
+    {
+      "name": "Daawat Rozana rice 5 kg",
+      "price": 449,
+      "category": "Pantry"
+    },
+    {
+      "name": "India Gate Classic 1 kg",
+      "price": 209,
+      "category": "Pantry"
+    },
+    {
+      "name": "Fortune Sunlite 1 L",
+      "price": 165,
+      "category": "Pantry"
+    },
+    {
+      "name": "Saffola Gold 1 L",
+      "price": 189,
+      "category": "Pantry"
+    },
+    {
+      "name": "Aashirvaad Select atta 5 kg",
+      "price": 325,
+      "category": "Pantry"
+    },
+    {
+      "name": "Tata Sampann moong dal 1 kg",
+      "price": 160,
+      "category": "Pantry"
+    },
+    {
+      "name": "Tata Sampann masoor dal 1 kg",
+      "price": 119,
+      "category": "Pantry"
+    },
+    {
+      "name": "Rajma Chitra 500 g",
+      "price": 105,
+      "category": "Pantry"
+    },
+    {
+      "name": "Kabuli chana 500 g",
+      "price": 89,
+      "category": "Pantry"
+    },
+    {
+      "name": "Tata Tea Gold 250 g",
+      "price": 149,
+      "category": "Pantry"
+    },
+    {
+      "name": "Nescafé Classic 50 g",
+      "price": 189,
+      "category": "Pantry"
+    },
+    {
+      "name": "Brooke Bond Red Label 500 g",
+      "price": 255,
+      "category": "Pantry"
+    },
+    {
+      "name": "Bru Instant 100 g",
+      "price": 279,
+      "category": "Pantry"
+    },
+    {
+      "name": "Kissan Mixed Fruit Jam 500 g",
+      "price": 175,
+      "category": "Pantry"
+    },
+    {
+      "name": "Dabur Honey 250 g",
+      "price": 129,
+      "category": "Pantry"
+    },
+    {
+      "name": "Maggi Masala 6 pack",
+      "price": 84,
+      "category": "Pantry"
+    },
+    {
+      "name": "Quaker Oats 1 kg",
+      "price": 189,
+      "category": "Pantry"
+    },
+    {
+      "name": "Kelloggs Corn Flakes 475 g",
+      "price": 205,
+      "category": "Pantry"
+    },
+    {
+      "name": "Weikfield Pasta 500 g",
+      "price": 120,
+      "category": "Pantry"
+    }
+  ],
+  "restaurant": [
+    {
+      "name": "Chicken Dum Biryani",
+      "price": 289,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_1.jpg"
+    },
+    {
+      "name": "Paneer Tikka",
+      "price": 239,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_2.jpg"
+    },
+    {
+      "name": "Butter Chicken + 2 Naan",
+      "price": 329,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_3.jpg"
+    },
+    {
+      "name": "Chicken 65",
+      "price": 249,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_6.jpg"
+    },
+    {
+      "name": "Mutton Dum Biryani",
+      "price": 389,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_5.jpg"
+    },
+    {
+      "name": "Veg Dum Biryani",
+      "price": 219,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_4.jpg"
+    },
+    {
+      "name": "Egg Biryani",
+      "price": 229,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_1.jpg"
+    },
+    {
+      "name": "Hyderabadi Haleem",
+      "price": 279,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_5.jpg"
+    },
+    {
+      "name": "Mirchi ka Salan",
+      "price": 40,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_8.jpg"
+    },
+    {
+      "name": "Gulab Jamun (2 pcs)",
+      "price": 69,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_7.jpg"
+    },
+    {
+      "name": "Sweet Lassi",
+      "price": 79,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_9.jpg"
+    },
+    {
+      "name": "Margherita",
+      "price": 249,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-r_2.jpg"
+    },
+    {
+      "name": "Farmhouse",
+      "price": 329,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-r_2.jpg"
+    },
+    {
+      "name": "Pepperoni Feast",
+      "price": 389,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-r_2.jpg"
+    },
+    {
+      "name": "Garlic Bread",
+      "price": 119,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_2.png"
+    },
+    {
+      "name": "Choco Lava Cake",
+      "price": 99,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_6.png"
+    },
+    {
+      "name": "Classic Smash",
+      "price": 199,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_3.png"
+    },
+    {
+      "name": "Peri Peri Chicken",
+      "price": 219,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-r_3.jpg"
+    },
+    {
+      "name": "Veg Crunch",
+      "price": 149,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_3.png"
+    },
+    {
+      "name": "Cheese Burst Fries",
+      "price": 129,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-r_3.jpg"
+    },
+    {
+      "name": "Masala Dosa combo",
+      "price": 149,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_7.png"
+    },
+    {
+      "name": "Idli Vada (2+1)",
+      "price": 99,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_7.png"
+    },
+    {
+      "name": "Ghee Podi Dosa",
+      "price": 169,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_7.png"
+    },
+    {
+      "name": "Mango Lassi",
+      "price": 89,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-d_9.jpg"
+    },
+    {
+      "name": "Kesari Bath",
+      "price": 69,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_6.png"
+    },
+    {
+      "name": "Egg Chicken Roll",
+      "price": 119,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_8.png"
+    },
+    {
+      "name": "Paneer Kathi Roll",
+      "price": 129,
+      "category": "Kitchen",
+      "image": "/catalog/restaurant-c_8.png"
+    },
+    {
+      "name": "Kosha Mangsho",
+      "price": 390,
+      "category": "Bengali"
+    },
+    {
+      "name": "Luchi Aloo Dum",
+      "price": 119,
+      "category": "Bengali"
+    },
+    {
+      "name": "Cholar Dal",
+      "price": 110,
+      "category": "Bengali"
+    },
+    {
+      "name": "Shukto",
+      "price": 135,
+      "category": "Bengali"
+    },
+    {
+      "name": "Bhetki Fish Fry",
+      "price": 220,
+      "category": "Bengali"
+    },
+    {
+      "name": "Doi Katla",
+      "price": 260,
+      "category": "Bengali"
+    },
+    {
+      "name": "Prawn Malai Curry",
+      "price": 380,
+      "category": "Bengali"
+    },
+    {
+      "name": "Basanti Pulao",
+      "price": 190,
+      "category": "Bengali"
+    },
+    {
+      "name": "Mochar Ghonto",
+      "price": 149,
+      "category": "Bengali"
+    },
+    {
+      "name": "Aloo Posto",
+      "price": 160,
+      "category": "Bengali"
+    },
+    {
+      "name": "Shorshe Ilish",
+      "price": 499,
+      "category": "Bengali"
+    },
+    {
+      "name": "Chingri Cutlet",
+      "price": 249,
+      "category": "Bengali"
+    },
+    {
+      "name": "Kolkata Egg Roll",
+      "price": 80,
+      "category": "Bengali"
+    },
+    {
+      "name": "Double Chicken Roll",
+      "price": 169,
+      "category": "Bengali"
+    },
+    {
+      "name": "Mughlai Paratha",
+      "price": 159,
+      "category": "Bengali"
+    },
+    {
+      "name": "Mutton Chaap",
+      "price": 340,
+      "category": "Bengali"
+    },
+    {
+      "name": "Chicken Rezala",
+      "price": 295,
+      "category": "Bengali"
+    },
+    {
+      "name": "Fish Kabiraji",
+      "price": 260,
+      "category": "Bengali"
+    },
+    {
+      "name": "Mishti Doi",
+      "price": 80,
+      "category": "Bengali"
+    },
+    {
+      "name": "Nolen Gur Sandesh",
+      "price": 65,
+      "category": "Bengali"
+    },
+    {
+      "name": "Rasgulla pair",
+      "price": 50,
+      "category": "Bengali"
+    },
+    {
+      "name": "Malpua",
+      "price": 89,
+      "category": "Bengali"
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 249,
+      "category": "Cafe"
+    },
+    {
+      "name": "Farmhouse Pizza",
+      "price": 329,
+      "category": "Cafe"
+    },
+    {
+      "name": "Penne Arrabbiata",
+      "price": 229,
+      "category": "Cafe"
+    },
+    {
+      "name": "Chicken Alfredo",
+      "price": 289,
+      "category": "Cafe"
+    },
+    {
+      "name": "Cheese Garlic Bread",
+      "price": 149,
+      "category": "Cafe"
+    },
+    {
+      "name": "Grilled Club Sandwich",
+      "price": 195,
+      "category": "Cafe"
+    },
+    {
+      "name": "Aloo Tikki Burger",
+      "price": 109,
+      "category": "Cafe"
+    },
+    {
+      "name": "Crispy Chicken Burger",
+      "price": 189,
+      "category": "Cafe"
+    },
+    {
+      "name": "Peri Peri Fries",
+      "price": 119,
+      "category": "Cafe"
+    },
+    {
+      "name": "Cold Coffee",
+      "price": 135,
+      "category": "Cafe"
+    },
+    {
+      "name": "Masala Chai",
+      "price": 35,
+      "category": "Cafe"
+    },
+    {
+      "name": "Filter Coffee",
+      "price": 65,
+      "category": "Cafe"
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "price": 85,
+      "category": "Cafe"
+    },
+    {
+      "name": "Chocolate Brownie",
+      "price": 145,
+      "category": "Cafe"
+    },
+    {
+      "name": "Baked Cheesecake",
+      "price": 210,
+      "category": "Cafe"
+    },
+    {
+      "name": "Masala Dosa",
+      "price": 119,
+      "category": "Meals"
+    },
+    {
+      "name": "Idli Sambar",
+      "price": 89,
+      "category": "Meals"
+    },
+    {
+      "name": "Medu Vada",
+      "price": 95,
+      "category": "Meals"
+    },
+    {
+      "name": "Rava Dosa",
+      "price": 129,
+      "category": "Meals"
+    },
+    {
+      "name": "Rajma Chawal",
+      "price": 159,
+      "category": "Meals"
+    },
+    {
+      "name": "Chole Bhature",
+      "price": 145,
+      "category": "Meals"
+    },
+    {
+      "name": "Dal Makhani",
+      "price": 215,
+      "category": "Meals"
+    },
+    {
+      "name": "Kadhai Paneer",
+      "price": 245,
+      "category": "Meals"
+    },
+    {
+      "name": "Butter Naan",
+      "price": 49,
+      "category": "Meals"
+    },
+    {
+      "name": "Garlic Naan",
+      "price": 59,
+      "category": "Meals"
+    },
+    {
+      "name": "Chicken Tikka Masala",
+      "price": 299,
+      "category": "Meals"
+    },
+    {
+      "name": "Chilli Chicken",
+      "price": 250,
+      "category": "Meals"
+    },
+    {
+      "name": "Veg Hakka Noodles",
+      "price": 165,
+      "category": "Meals"
+    },
+    {
+      "name": "Egg Fried Rice",
+      "price": 179,
+      "category": "Meals"
+    },
+    {
+      "name": "Chicken Schezwan Rice",
+      "price": 229,
+      "category": "Meals"
+    },
+    {
+      "name": "Steamed Veg Momos",
+      "price": 110,
+      "category": "Meals"
+    },
+    {
+      "name": "Chicken Momos",
+      "price": 139,
+      "category": "Meals"
+    },
+    {
+      "name": "Veg Manchurian",
+      "price": 175,
+      "category": "Meals"
+    },
+    {
+      "name": "Malai Kofta",
+      "price": 220,
+      "category": "Meals"
+    },
+    {
+      "name": "Jeera Rice",
+      "price": 135,
+      "category": "Meals"
+    }
+  ],
+  "ecommerce": [
+    {
+      "name": "Low-top canvas sneakers",
+      "price": 1499,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_1.jpg"
+    },
+    {
+      "name": "Cotton straight kurta",
+      "price": 899,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_3.jpg"
+    },
+    {
+      "name": "Light-wash denim jacket",
+      "price": 1799,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_4.jpg"
+    },
+    {
+      "name": "Floral midi dress",
+      "price": 1099,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_5.jpg"
+    },
+    {
+      "name": "Kids tee & shorts set",
+      "price": 649,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_6.jpg"
+    },
+    {
+      "name": "Analog watch, leather strap",
+      "price": 1299,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_8.jpg"
+    },
+    {
+      "name": "Polarised sunglasses",
+      "price": 799,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_9.jpg"
+    },
+    {
+      "name": "Crew-neck tee",
+      "price": 499,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_2.jpg"
+    },
+    {
+      "name": "Laptop backpack",
+      "price": 1199,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-f_7.jpg"
+    },
+    {
+      "name": "Wireless earbuds, 40 h battery",
+      "price": 1299,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_2.jpg"
+    },
+    {
+      "name": "Smartphone 8 GB / 128 GB",
+      "price": 14999,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_1.jpg"
+    },
+    {
+      "name": "Portable speaker, 20 W",
+      "price": 1799,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_5.jpg"
+    },
+    {
+      "name": "Laptop 14\", 16 GB",
+      "price": 52990,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_4.jpg"
+    },
+    {
+      "name": "Smartwatch, AMOLED, calling",
+      "price": 2199,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_3.jpg"
+    },
+    {
+      "name": "Racing car toy",
+      "price": 549,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_6.jpg"
+    },
+    {
+      "name": "Building blocks, 250 pcs",
+      "price": 799,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_7.jpg"
+    },
+    {
+      "name": "Mixer grinder 750 W",
+      "price": 2899,
+      "category": "Fashion",
+      "image": "/catalog/ecommerce-x_8.jpg"
+    },
+    {
+      "name": "Samsung Galaxy A15 5G",
+      "price": 14999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Redmi Note 13 5G",
+      "price": 15999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Apple iPhone 15 128 GB",
+      "price": 52999,
+      "category": "Electronics"
+    },
+    {
+      "name": "OnePlus Nord CE 4",
+      "price": 21999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Google Pixel 8a",
+      "price": 36999,
+      "category": "Electronics"
+    },
+    {
+      "name": "realme Narzo 70",
+      "price": 14999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Motorola Edge 50 Fusion",
+      "price": 19999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Samsung Galaxy Tab A9",
+      "price": 12999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Apple AirPods Pro 2",
+      "price": 19999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Sony WH-CH520",
+      "price": 3999,
+      "category": "Electronics"
+    },
+    {
+      "name": "JBL Go 3",
+      "price": 2499,
+      "category": "Electronics"
+    },
+    {
+      "name": "boAt Airdopes 141",
+      "price": 1199,
+      "category": "Electronics"
+    },
+    {
+      "name": "Noise ColorFit Pro 4",
+      "price": 2499,
+      "category": "Electronics"
+    },
+    {
+      "name": "Amazfit Bip 5",
+      "price": 5499,
+      "category": "Electronics"
+    },
+    {
+      "name": "Logitech M185 mouse",
+      "price": 649,
+      "category": "Electronics"
+    },
+    {
+      "name": "Logitech K380 keyboard",
+      "price": 2699,
+      "category": "Electronics"
+    },
+    {
+      "name": "HP 64 GB pen drive",
+      "price": 499,
+      "category": "Electronics"
+    },
+    {
+      "name": "SanDisk Ultra 128 GB",
+      "price": 899,
+      "category": "Electronics"
+    },
+    {
+      "name": "Samsung T7 SSD 1 TB",
+      "price": 7499,
+      "category": "Electronics"
+    },
+    {
+      "name": "Mi Power Bank 3i",
+      "price": 1599,
+      "category": "Electronics"
+    },
+    {
+      "name": "Anker Nano 20 W",
+      "price": 1399,
+      "category": "Electronics"
+    },
+    {
+      "name": "Belkin USB-C cable",
+      "price": 899,
+      "category": "Electronics"
+    },
+    {
+      "name": "Fire TV Stick 4K",
+      "price": 4499,
+      "category": "Electronics"
+    },
+    {
+      "name": "Echo Dot 5th Gen",
+      "price": 4799,
+      "category": "Electronics"
+    },
+    {
+      "name": "Canon PIXMA G3010",
+      "price": 12999,
+      "category": "Electronics"
+    },
+    {
+      "name": "TP-Link Archer C6",
+      "price": 2399,
+      "category": "Electronics"
+    },
+    {
+      "name": "Lenovo IdeaPad Slim 3",
+      "price": 36990,
+      "category": "Electronics"
+    },
+    {
+      "name": "ASUS Vivobook 15",
+      "price": 39999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Dell S2421HN monitor",
+      "price": 10999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Apple Watch SE",
+      "price": 22999,
+      "category": "Electronics"
+    },
+    {
+      "name": "Milton Thermosteel 1 L",
+      "price": 899,
+      "category": "Home"
+    },
+    {
+      "name": "Cello lunch box",
+      "price": 349,
+      "category": "Home"
+    },
+    {
+      "name": "Borosil glass bottle",
+      "price": 459,
+      "category": "Home"
+    },
+    {
+      "name": "Prestige induction cooktop",
+      "price": 2199,
+      "category": "Home"
+    },
+    {
+      "name": "Hawkins Classic 3 L",
+      "price": 1599,
+      "category": "Home"
+    },
+    {
+      "name": "Pigeon electric kettle",
+      "price": 899,
+      "category": "Home"
+    },
+    {
+      "name": "Philips air fryer HD9200",
+      "price": 5999,
+      "category": "Home"
+    },
+    {
+      "name": "Bajaj Rex mixer grinder",
+      "price": 2499,
+      "category": "Home"
+    },
+    {
+      "name": "Usha Mist Air fan",
+      "price": 2099,
+      "category": "Home"
+    },
+    {
+      "name": "Crompton LED bulb 9 W",
+      "price": 99,
+      "category": "Home"
+    },
+    {
+      "name": "Wipro smart bulb",
+      "price": 499,
+      "category": "Home"
+    },
+    {
+      "name": "Havells Instanio 3 L",
+      "price": 3299,
+      "category": "Home"
+    },
+    {
+      "name": "Kent Grand water purifier",
+      "price": 15999,
+      "category": "Home"
+    },
+    {
+      "name": "Eureka Forbes Quick Clean",
+      "price": 3699,
+      "category": "Home"
+    },
+    {
+      "name": "Philips steam iron",
+      "price": 1699,
+      "category": "Home"
+    },
+    {
+      "name": "Bombay Dyeing double bedsheet",
+      "price": 1299,
+      "category": "Home"
+    },
+    {
+      "name": "Spaces bath towel",
+      "price": 549,
+      "category": "Home"
+    },
+    {
+      "name": "Sleepwell memory pillow",
+      "price": 999,
+      "category": "Home"
+    },
+    {
+      "name": "Signoraware lunch set",
+      "price": 689,
+      "category": "Home"
+    },
+    {
+      "name": "Solimo storage box",
+      "price": 459,
+      "category": "Home"
+    },
+    {
+      "name": "Puma Smash sneakers",
+      "price": 2499,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Adidas Runfalcon 3",
+      "price": 3299,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Nike Revolution 7",
+      "price": 3499,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Bata formal shoes",
+      "price": 1899,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Woodland trekking boots",
+      "price": 4299,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Levi’s 511 jeans",
+      "price": 2799,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Allen Solly polo shirt",
+      "price": 1099,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Van Heusen formal shirt",
+      "price": 1699,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Wildcraft backpack 30 L",
+      "price": 1399,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "American Tourister cabin trolley",
+      "price": 3999,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Fastrack analog watch",
+      "price": 1799,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Titan Karishma watch",
+      "price": 2999,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Ray-Ban Aviator",
+      "price": 6499,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Skybags daypack",
+      "price": 999,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Decathlon yoga mat",
+      "price": 699,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Yonex Mavis 350",
+      "price": 1099,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Cosco football",
+      "price": 799,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Nivia volleyball",
+      "price": 649,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Casio FX-991ES Plus",
+      "price": 1299,
+      "category": "Lifestyle"
+    },
+    {
+      "name": "Classmate notebook pack",
+      "price": 289,
+      "category": "Lifestyle"
+    }
+  ],
+  "pharmacy": [
+    {
+      "name": "Cetaphil Gentle Cleanser 125 ml",
+      "price": 399,
+      "category": "Personal"
+    },
+    {
+      "name": "Cetaphil Moisturising Lotion 100 ml",
+      "price": 549,
+      "category": "Personal"
+    },
+    {
+      "name": "Bioderma Sensibio H2O 100 ml",
+      "price": 395,
+      "category": "Personal"
+    },
+    {
+      "name": "CeraVe Hydrating Cleanser 236 ml",
+      "price": 899,
+      "category": "Personal"
+    },
+    {
+      "name": "Neutrogena Ultra Sheer 30 ml",
+      "price": 299,
+      "category": "Personal"
+    },
+    {
+      "name": "Vaseline Original 100 ml",
+      "price": 155,
+      "category": "Personal"
+    },
+    {
+      "name": "Sebamed Face Wash 50 ml",
+      "price": 335,
+      "category": "Personal"
+    },
+    {
+      "name": "Himalaya Neem Face Wash 100 ml",
+      "price": 185,
+      "category": "Personal"
+    },
+    {
+      "name": "Boroline 20 g",
+      "price": 49,
+      "category": "Personal"
+    },
+    {
+      "name": "Nivea Soft 100 ml",
+      "price": 199,
+      "category": "Personal"
+    },
+    {
+      "name": "Dove Beauty Bar 100 g",
+      "price": 65,
+      "category": "Personal"
+    },
+    {
+      "name": "Colgate Total 120 g",
+      "price": 115,
+      "category": "Personal"
+    },
+    {
+      "name": "Sensodyne Fresh Gel 75 g",
+      "price": 145,
+      "category": "Personal"
+    },
+    {
+      "name": "Oral-B Pro Health brush",
+      "price": 95,
+      "category": "Personal"
+    },
+    {
+      "name": "Listerine Cool Mint 250 ml",
+      "price": 162,
+      "category": "Personal"
+    },
+    {
+      "name": "Pepsodent Germicheck 150 g",
+      "price": 110,
+      "category": "Personal"
+    },
+    {
+      "name": "Dabur Red Paste 100 g",
+      "price": 69,
+      "category": "Personal"
+    },
+    {
+      "name": "Pears Pure & Gentle 125 g",
+      "price": 95,
+      "category": "Personal"
+    },
+    {
+      "name": "Dettol Original handwash 200 ml",
+      "price": 99,
+      "category": "Personal"
+    },
+    {
+      "name": "Savlon handwash 200 ml",
+      "price": 95,
+      "category": "Personal"
+    },
+    {
+      "name": "Pampers All Round Protection M 42",
+      "price": 649,
+      "category": "Care"
+    },
+    {
+      "name": "Huggies Wonder Pants L 34",
+      "price": 559,
+      "category": "Care"
+    },
+    {
+      "name": "Himalaya Baby Lotion 200 ml",
+      "price": 195,
+      "category": "Care"
+    },
+    {
+      "name": "Sebamed Baby Shampoo 150 ml",
+      "price": 495,
+      "category": "Care"
+    },
+    {
+      "name": "Pigeon feeding bottle 120 ml",
+      "price": 350,
+      "category": "Care"
+    },
+    {
+      "name": "Mamaearth Baby Wipes 72",
+      "price": 199,
+      "category": "Care"
+    },
+    {
+      "name": "Johnson’s Baby Oil 200 ml",
+      "price": 249,
+      "category": "Care"
+    },
+    {
+      "name": "Whisper Ultra Clean XL 15",
+      "price": 175,
+      "category": "Care"
+    },
+    {
+      "name": "Stayfree Secure XL 20",
+      "price": 155,
+      "category": "Care"
+    },
+    {
+      "name": "Sofy Bodyfit 15",
+      "price": 110,
+      "category": "Care"
+    },
+    {
+      "name": "Friends Adult Diapers M 10",
+      "price": 495,
+      "category": "Care"
+    },
+    {
+      "name": "Himalaya Baby Powder 200 g",
+      "price": 175,
+      "category": "Care"
+    },
+    {
+      "name": "Chicco Baby Moments soap 100 g",
+      "price": 109,
+      "category": "Care"
+    },
+    {
+      "name": "Pampers Premium Care NB 24",
+      "price": 359,
+      "category": "Care"
+    },
+    {
+      "name": "Mee Mee wet wipes 80",
+      "price": 175,
+      "category": "Care"
+    },
+    {
+      "name": "Omron HEM 7120 monitor",
+      "price": 1899,
+      "category": "Equipment"
+    },
+    {
+      "name": "Dr Morepen BP-02 monitor",
+      "price": 1350,
+      "category": "Equipment"
+    },
+    {
+      "name": "Accu-Chek Active strips 50",
+      "price": 995,
+      "category": "Equipment"
+    },
+    {
+      "name": "OneTouch Select Plus strips 25",
+      "price": 649,
+      "category": "Equipment"
+    },
+    {
+      "name": "Dr Morepen BG-03 meter",
+      "price": 699,
+      "category": "Equipment"
+    },
+    {
+      "name": "Omron MC-246 thermometer",
+      "price": 250,
+      "category": "Equipment"
+    },
+    {
+      "name": "BPL pulse oximeter",
+      "price": 1299,
+      "category": "Equipment"
+    },
+    {
+      "name": "Tynor knee cap M",
+      "price": 320,
+      "category": "Equipment"
+    },
+    {
+      "name": "Tynor ankle binder L",
+      "price": 390,
+      "category": "Equipment"
+    },
+    {
+      "name": "Vissco wrist brace",
+      "price": 420,
+      "category": "Equipment"
+    },
+    {
+      "name": "Dyna lumbar belt L",
+      "price": 799,
+      "category": "Equipment"
+    },
+    {
+      "name": "Flamingo hot water bag",
+      "price": 259,
+      "category": "Equipment"
+    },
+    {
+      "name": "Romsons nebulizer",
+      "price": 1599,
+      "category": "Equipment"
+    },
+    {
+      "name": "Nipro lancets 100",
+      "price": 229,
+      "category": "Equipment"
+    },
+    {
+      "name": "3M Micropore tape",
+      "price": 89,
+      "category": "Equipment"
+    },
+    {
+      "name": "Hansaplast bandages 20",
+      "price": 59,
+      "category": "Equipment"
+    },
+    {
+      "name": "Sterile gauze 10 pcs",
+      "price": 99,
+      "category": "Equipment"
+    },
+    {
+      "name": "Crepe bandage 10 cm",
+      "price": 139,
+      "category": "Equipment"
+    },
+    {
+      "name": "Surgical masks 50 pcs",
+      "price": 199,
+      "category": "Equipment"
+    },
+    {
+      "name": "Nitrile gloves 100 pcs",
+      "price": 399,
+      "category": "Equipment"
+    },
+    {
+      "name": "Digital weighing scale",
+      "price": 1199,
+      "category": "Equipment"
+    },
+    {
+      "name": "Pill organiser 7 days",
+      "price": 149,
+      "category": "Equipment"
+    },
+    {
+      "name": "Reusable cold pack",
+      "price": 229,
+      "category": "Equipment"
+    },
+    {
+      "name": "Walking stick adjustable",
+      "price": 699,
+      "category": "Equipment"
+    },
+    {
+      "name": "Cotton crepe roll",
+      "price": 119,
+      "category": "Equipment"
+    }
+  ],
+  "services": [
+    {
+      "name": "AC deep clean",
+      "price": 649,
+      "category": "Home"
+    },
+    {
+      "name": "AC gas refill",
+      "price": 2499,
+      "category": "Home"
+    },
+    {
+      "name": "Split AC installation",
+      "price": 1599,
+      "category": "Home"
+    },
+    {
+      "name": "Geyser repair visit",
+      "price": 249,
+      "category": "Home"
+    },
+    {
+      "name": "Washing machine repair",
+      "price": 299,
+      "category": "Home"
+    },
+    {
+      "name": "Refrigerator inspection",
+      "price": 299,
+      "category": "Home"
+    },
+    {
+      "name": "Ceiling fan installation",
+      "price": 199,
+      "category": "Home"
+    },
+    {
+      "name": "Switchboard replacement",
+      "price": 299,
+      "category": "Home"
+    },
+    {
+      "name": "Door lock fitting",
+      "price": 349,
+      "category": "Home"
+    },
+    {
+      "name": "Furniture assembly",
+      "price": 699,
+      "category": "Home"
+    },
+    {
+      "name": "Drain cleaning",
+      "price": 499,
+      "category": "Home"
+    },
+    {
+      "name": "Bathroom deep clean",
+      "price": 449,
+      "category": "Home"
+    },
+    {
+      "name": "Kitchen degreasing",
+      "price": 899,
+      "category": "Home"
+    },
+    {
+      "name": "Sofa cleaning",
+      "price": 649,
+      "category": "Home"
+    },
+    {
+      "name": "Carpet shampoo",
+      "price": 549,
+      "category": "Home"
+    },
+    {
+      "name": "Water tank cleaning",
+      "price": 999,
+      "category": "Home"
+    },
+    {
+      "name": "RO filter service",
+      "price": 499,
+      "category": "Home"
+    },
+    {
+      "name": "Pest control",
+      "price": 1299,
+      "category": "Home"
+    },
+    {
+      "name": "Home painting visit",
+      "price": 199,
+      "category": "Home"
+    },
+    {
+      "name": "Moving assistance",
+      "price": 1999,
+      "category": "Home"
+    },
+    {
+      "name": "Wi-Fi setup",
+      "price": 399,
+      "category": "Home"
+    },
+    {
+      "name": "Laptop diagnosis",
+      "price": 349,
+      "category": "Home"
+    },
+    {
+      "name": "CCTV installation",
+      "price": 799,
+      "category": "Home"
+    },
+    {
+      "name": "Inverter inspection",
+      "price": 249,
+      "category": "Home"
+    },
+    {
+      "name": "Haircut at home",
+      "price": 299,
+      "category": "Personal"
+    },
+    {
+      "name": "Beard trim",
+      "price": 149,
+      "category": "Personal"
+    },
+    {
+      "name": "Classic facial",
+      "price": 599,
+      "category": "Personal"
+    },
+    {
+      "name": "Manicure",
+      "price": 399,
+      "category": "Personal"
+    },
+    {
+      "name": "Bridal makeup trial",
+      "price": 1499,
+      "category": "Personal"
+    },
+    {
+      "name": "Laundry per kg",
+      "price": 99,
+      "category": "Personal"
+    },
+    {
+      "name": "Dry cleaning suit",
+      "price": 349,
+      "category": "Personal"
+    },
+    {
+      "name": "Home nursing visit",
+      "price": 799,
+      "category": "Personal"
+    },
+    {
+      "name": "Yoga session",
+      "price": 499,
+      "category": "Personal"
+    },
+    {
+      "name": "Home cooking visit",
+      "price": 599,
+      "category": "Personal"
+    }
+  ],
+  "rides": [
+    {
+      "name": "Toto",
+      "price": 35,
+      "category": "Transport"
+    },
+    {
+      "name": "Airport cab",
+      "price": 650,
+      "category": "Transport"
+    },
+    {
+      "name": "Parcel pickup",
+      "price": 79,
+      "category": "Transport"
+    },
+    {
+      "name": "Premium sedan",
+      "price": 260,
+      "category": "Transport"
+    },
+    {
+      "name": "City taxi",
+      "price": 125,
+      "category": "Transport"
+    },
+    {
+      "name": "XL cab",
+      "price": 299,
+      "category": "Transport"
+    },
+    {
+      "name": "Electric auto",
+      "price": 65,
+      "category": "Transport"
+    },
+    {
+      "name": "Bike express",
+      "price": 59,
+      "category": "Transport"
+    }
+  ]
+}
